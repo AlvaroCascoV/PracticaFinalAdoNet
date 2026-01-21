@@ -74,6 +74,9 @@ namespace PracticaFinalAdoNet
             int salario = int.Parse(this.txtSalario.Text);
             await this.repo.UpdateEmpleadoAsync(empno, apellido, oficio, salario);
             MessageBox.Show("Empleado actualizado correctamente.");
+            this.txtApellido.Clear();
+            this.txtOficio.Clear();
+            this.txtSalario.Clear();
             await this.LoadEmpleadosAsync();
         }
 
